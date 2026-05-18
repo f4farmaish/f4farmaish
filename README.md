@@ -17,11 +17,10 @@
 
 ---
 
-### 🔭 Currently Studying:
-- BS Information Technology (7th Semester)
+- BS Information Technology
 
 ### 🌱 Currently Learning:
-- **Next.js** and **Java**
+- **Java**
 
 ### 🤝 Looking to Collaborate On:
 - **Web Development Projects**
@@ -30,7 +29,7 @@
 - **Java**
 
 ### 👨‍💻 Portfolio:
-- [farmaishportfolio.netlify.app](https://farmaishportfolio.netlify.app)
+-farmaish.netlify.app
 
 ### 💬 Ask Me About:
 - **React JS, Node JS, Express JS, Java, SQL, MongoDB, Tailwind CSS**
